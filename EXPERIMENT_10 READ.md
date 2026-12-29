@@ -28,7 +28,8 @@ To perform structural analysis of a cantilever beam using the Simulation applica
 10. Analyse the simulation results and verify the structural behaviour of the cantilever beam.
 
 **OUTCOME**
-<img width="1600" height="900" alt="WhatsApp Image 2026-12-10 at 11 46 16 AM (2)" src="https://github.com/user-attachments/assets/4271a378-7a63-46da-857d-8eece3423dfb" />
+<img width="1836" height="856" alt="image" src="https://github.com/user-attachments/assets/b3b77840-f7da-40a9-ab41-9aab45d288bf" />
+
 
 
 ## Result
